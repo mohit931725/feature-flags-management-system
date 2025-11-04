@@ -1,0 +1,38 @@
+Step 1 — Make sure server.js exists
+
+Check this path:
+
+C:\Users\ranaa\Desktop\feature-flags\backend\server.js
+
+
+If it’s not there, create it again with the full code I gave you earlier.
+
+If it is there, move to step 2.
+
+Step 2 — Navigate to backend folder
+
+Open CMD and run:
+
+cd C:\Users\ranaa\Desktop\feature-flags\backend
+
+
+You should now be inside backend folder.
+Type:
+
+dir
+
+
+You should see server.js listed.
+
+Step 3 — Run nodemon
+
+Once you are in backend:
+
+npx nodemon server.js
+
+docker start featureflags-redis
+docker ps
+✅ This tells Node to start server.js from the correct folder.
+
+cd C:\Users\ranaa\Desktop\feature-flags\frontend
+npm run dev
